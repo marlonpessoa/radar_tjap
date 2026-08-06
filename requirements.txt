@@ -1,0 +1,6 @@
+beautifulsoup4
+google-genai
+pywhatkit
+requests
+schedule
+python-dotenv

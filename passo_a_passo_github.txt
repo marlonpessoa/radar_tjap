@@ -1,0 +1,92 @@
+============================================================
+PASSO A PASSO - ENVIAR ALTERAÇÕES PARA O GITHUB
+============================================================
+
+Projeto: radar_tjap (NewsTracker)
+Repositório: https://github.com/marlonpessoa/radar_tjap.git
+Branch: main
+
+============================================================
+PASSO 1 - VERIFICAR O STATUS DAS ALTERAÇÕES
+============================================================
+
+    git status
+
+    (Isto mostra quais arquivos foram alterados, novos ou deletados)
+
+============================================================
+PASSO 2 - ADICIONAR TODAS AS ALTERAÇÕES AO STAGING
+============================================================
+
+    git add .
+
+    (Adiciona todos os arquivos modificados e novos ao commit)
+
+============================================================
+PASSO 3 - CRIAR O COMMIT
+============================================================
+
+    git commit -m "adiciona Gazeta do Amapá como fonte de notícias"
+
+============================================================
+PASSO 4 - ENVIAR PARA O GITHUB
+============================================================
+
+    git push origin main
+
+============================================================
+PASSO 5 - CONFIRMAR O ENVIO
+============================================================
+
+    Abra o navegador e acesse:
+    https://github.com/marlonpessoa/radar_tjap
+
+    Verifique se o commit aparece na branch main.
+
+============================================================
+COMANDOS ÚTEIS (SE PRECISAR DESFAZER ALGO)
+============================================================
+
+    # Ver o histórico de commits
+    git log --oneline -5
+
+    # Ver o diff de uma alteração específica
+    git diff agente_tjap.py
+
+    # Desfazer um arquivo do staging (mantém a alteração local)
+    git restore --staged nome_do_arquivo
+
+    # Desfazer todas as alterações locais (CUIDADO!)
+    git restore .
+
+    # Criar uma branch nova (se precisar de uma feature)
+    git checkout -b nova-branch
+
+============================================================
+ARQUIVOS ENVIADOS NESTE COMMIT
+============================================================
+
+    M  .gitignore
+    M  agente_tjap.py      (adicionado Gazeta do Amapá)
+    M  requirements.txt
+    A  analyze_diario.py
+    A  out.html
+    A  requirements2.txt
+    M  PyWhatKit_DB.txt
+
+============================================================
+OBSERVAÇÕES
+============================================================
+
+1. O arquivo out.html é um arquivo binário de ~1.1 MB.
+   Se não for necessário no repositório, adicione ao .gitignore.
+
+2. O requirements2.txt contém muitas dependências de outro projeto.
+   Considere removê-lo se não for usado neste projeto.
+
+3. O .gitignore já exclui: .env, .venv, __pycache__, *.pyc,
+   noticias_enviadas.json, *.log, PyWhatKit_DB.txt
+
+============================================================
+FIM
+============================================================

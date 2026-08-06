@@ -1,0 +1,8 @@
+.env
+.venv
+venv/
+__pycache__/
+*.pyc
+noticias_enviadas.json
+*.log
+PyWhatKit_DB.txt
